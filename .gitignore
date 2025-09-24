@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+
+# Environment (maxfiy fayllar)
+.env
+
+# OS fayllar
+.DS_Store
+Thumbs.db
+
+# IDE sozlamalari
+.vscode/
+.idea/
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+
+# Environment (maxfiy fayllar)
+.env
+
+# OS fayllar
+.DS_Store
+Thumbs.db
+
+# IDE sozlamalari
+.vscode/
+.idea/
